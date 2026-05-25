@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#17171d"/>
+  <rect x="80" y="80" width="1040" height="640" rx="32" fill="#1d1d24" stroke="#00ff8a" stroke-width="4"/>
+  <text x="120" y="165" fill="#00ff8a" font-family="monospace" font-size="56" font-weight="900">Human Speed Detection</text>
+  <text x="120" y="214" fill="#b7b7c3" font-family="Arial" font-size="28">Computer vision / pose tracking / analytics</text>
+  <rect x="130" y="280" width="620" height="360" rx="24" fill="#101014" stroke="#34343c"/>
+  <circle cx="430" cy="350" r="34" fill="none" stroke="#00ff8a" stroke-width="9"/>
+  <path d="M430 385v95M430 420l-82 55M430 420l88 44M430 480l-70 90M430 480l92 84" fill="none" stroke="#00ff8a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M240 560c125-125 320-125 450-20" fill="none" stroke="#00ff8a" stroke-width="6" stroke-dasharray="16 16" opacity=".65"/>
+  <rect x="800" y="300" width="270" height="320" rx="22" fill="#202027" stroke="#34343c"/>
+  <text x="838" y="385" fill="#00ff8a" font-family="monospace" font-size="54" font-weight="900">7.8 m/s</text>
+  <path d="M840 470h170M840 520h120M840 570h195" stroke="#00ff8a" stroke-width="14" stroke-linecap="round"/>
+</svg>

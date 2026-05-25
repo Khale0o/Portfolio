@@ -1,3 +1,14 @@
+const links = {
+  githubProfile: "https://github.com/Khale0o",
+  portfolioRepo: "https://github.com/Khale0o/Portfolio",
+  linkedIn: "#",
+  whatsapp: "#",
+  telegram: "#",
+  email: "khaled@example.com"
+};
+
+const icon = (name) => `<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
+
 const skills = {
   "Mobile & Frontend": ["Flutter", "Dart", "Responsive UI", "Dashboard UX"],
   "Backend & Database": ["Firebase Auth", "Cloud Firestore", "Firebase Hosting", "Supabase", "PostgreSQL", "RLS", "REST APIs"],
@@ -8,54 +19,144 @@ const skills = {
 
 const projects = [
   {
-    title: "SwimSaaS — Swimming Academy Management SaaS",
+    title: "SwimSaaS - Swimming Academy Management SaaS",
     shortTitle: "SwimSaaS",
-    image: "assets/images/swimsaas.jpg",
+    image: "assets/images/swimsaas.svg",
     description: "Multi-role academy management system with Firebase Auth, Firestore, swimmers, parents, attendance, subscriptions, finance, parent dashboard, realtime attendance history, and responsive web dashboard.",
     tech: ["Flutter", "Firebase Auth", "Firestore", "Responsive Web", "SaaS"],
     status: "In production-readiness development",
     category: "SaaS / Academy Management",
-    filters: ["SaaS", "Firebase"]
+    filters: ["SaaS", "Firebase"],
+    liveUrl: "#",
+    githubUrl: links.portfolioRepo,
+    caseStudy: {
+      problem: [
+        "Swimming academies often manage swimmers, parents, attendance, payments, and subscriptions across disconnected tools.",
+        "Coaches and admins need fast daily workflows without losing visibility into finance and attendance history.",
+        "Parents need clean access to relevant swimmer data without exposing admin-only operations."
+      ],
+      solution: [
+        "Designed a multi-role Flutter and Firebase system around academy workflows: admin, coach, parent, and swimmer records.",
+        "Structured Firestore collections for attendance, subscriptions, finance, and parent-facing history.",
+        "Built the dashboard direction around quick scanning, responsive layouts, and production-readiness details."
+      ],
+      features: ["Firebase Auth roles", "Realtime attendance history", "Swimmer and parent profiles", "Subscription and finance modules", "Responsive admin dashboard"],
+      highlights: ["Firestore data modeling for operational records", "Role-based screens and protected flows", "Mobile-first UI that also scales into a web dashboard"],
+      learned: ["Domain knowledge makes dashboard decisions sharper.", "Attendance and finance flows need simple states, not overcomplicated screens.", "Production readiness starts with clean roles and data boundaries."],
+      next: ["Add richer analytics", "Connect demo data", "Polish exportable finance reports"]
+    }
   },
   {
-    title: "AcademyPro — Multi-tenant Academy Management Platform",
+    title: "AcademyPro - Multi-tenant Academy Management Platform",
     shortTitle: "AcademyPro",
-    image: "assets/images/academypro.jpg",
+    image: "assets/images/academypro.svg",
     description: "Academy SaaS with Supabase backend, RLS security, audit logs, role-based access, multi-academy separation, admin dashboard, and production hardening.",
     tech: ["Flutter", "Supabase", "PostgreSQL", "RLS", "Audit Logs"],
     status: "Advanced prototype",
     category: "SaaS / Multi-tenant Platform",
-    filters: ["SaaS"]
+    filters: ["SaaS"],
+    liveUrl: "#",
+    githubUrl: links.portfolioRepo,
+    caseStudy: {
+      problem: [
+        "A SaaS academy platform needs strict separation between academies while keeping shared product logic maintainable.",
+        "Admin teams need audit trails and role permissions before a system can be trusted with real operations.",
+        "The platform must support future onboarding for multiple businesses."
+      ],
+      solution: [
+        "Planned a Supabase and PostgreSQL architecture with tenant-aware records and RLS policies.",
+        "Mapped admin dashboard modules around users, roles, audit logs, and academy settings.",
+        "Focused the prototype on security, separation, and production hardening rather than only UI screens."
+      ],
+      features: ["Multi-academy separation", "RLS-aware database model", "Audit log planning", "Role-based dashboard", "Admin tools"],
+      highlights: ["PostgreSQL schema thinking", "Supabase security rules", "Reusable SaaS dashboard patterns"],
+      learned: ["Multi-tenant products need security decisions early.", "Audit logs are product features, not just backend details.", "Clean admin UX reduces operational support later."],
+      next: ["Expand onboarding", "Add billing-ready tenant settings", "Create seeded demo accounts"]
+    }
   },
   {
-    title: "Smart Parking System — Graduation Project",
+    title: "Smart Parking System - Graduation Project",
     shortTitle: "Smart Parking",
-    image: "assets/images/smart-parking.jpg",
+    image: "assets/images/smart-parking.svg",
     description: "Flutter and Firebase smart parking system with booking flow, QR generation, Firestore data, parking slots, analytics dashboard, and planned IoT integration with Arduino/ESP32-CAM.",
     tech: ["Flutter", "Firebase", "Firestore", "QR", "IoT Concept", "Analytics"],
     status: "Graduation project",
     category: "Mobile App / IoT / Firebase",
-    filters: ["Firebase", "Mobile App", "IoT"]
+    filters: ["Firebase", "Mobile App", "IoT"],
+    liveUrl: "#",
+    githubUrl: links.portfolioRepo,
+    caseStudy: {
+      problem: [
+        "Drivers need a simple way to reserve parking slots and confirm booking status.",
+        "Parking operators need visibility into availability, usage, and booking activity.",
+        "The system needs a path toward IoT validation without making the app experience complicated."
+      ],
+      solution: [
+        "Built the concept around Flutter screens, Firebase data, QR-based booking confirmation, and dashboard analytics.",
+        "Planned slot states and booking flows that can later connect to Arduino or ESP32-CAM signals.",
+        "Kept the product direction practical for a graduation demo and future hardware integration."
+      ],
+      features: ["Slot booking flow", "QR generation", "Firestore records", "Analytics dashboard", "IoT integration concept"],
+      highlights: ["Realtime Firebase state", "Mobile booking UX", "Hardware-ready data flow planning"],
+      learned: ["IoT projects need clear app states before hardware complexity.", "QR flows make demos easier to validate.", "Analytics can explain the project value quickly."],
+      next: ["Connect real hardware signals", "Add operator reports", "Improve live slot visualization"]
+    }
   },
   {
     title: "Gym Management SaaS",
     shortTitle: "Gym SaaS",
-    image: "assets/images/gym-saas.jpg",
+    image: "assets/images/gym-saas.svg",
     description: "Multi-tenant gym management SaaS concept with member subscriptions, attendance, NFC/QR check-in, workout tracking, owner dashboard, staff management, and finance modules.",
     tech: ["Flutter", "Firebase/Supabase", "NFC", "QR", "SaaS Architecture"],
     status: "Product concept",
     category: "SaaS / Gym Management",
-    filters: ["SaaS", "Firebase"]
+    filters: ["SaaS", "Firebase"],
+    liveUrl: "#",
+    githubUrl: links.portfolioRepo,
+    caseStudy: {
+      problem: [
+        "Small and mid-size gyms need a clear way to manage memberships, check-ins, staff, and subscription status.",
+        "Owners need dashboards that show business health without digging through spreadsheets.",
+        "Members and staff need quick check-in options that fit real front-desk workflows."
+      ],
+      solution: [
+        "Planned a SaaS product around memberships, NFC/QR check-in, owner dashboards, and finance modules.",
+        "Designed the concept to support multi-tenant expansion and role-based access.",
+        "Focused on simple daily operations backed by scalable architecture decisions."
+      ],
+      features: ["Member subscriptions", "NFC/QR check-in", "Workout tracking concept", "Owner dashboard", "Staff management"],
+      highlights: ["Multi-tenant SaaS planning", "Check-in workflow design", "Finance and subscription modules"],
+      learned: ["Operational tools need fast repeated actions.", "Subscription visibility is central to gym management.", "Role boundaries matter for owners, staff, and members."],
+      next: ["Prototype member portal", "Create check-in demo", "Add subscription analytics"]
+    }
   },
   {
     title: "Human Speed Detection",
     shortTitle: "Speed Detection",
-    image: "assets/images/speed-detection.jpg",
+    image: "assets/images/speed-detection.svg",
     description: "Computer vision prototype using Flutter frontend, Flask backend, OpenCV/MediaPipe Pose, and video-based human speed estimation.",
     tech: ["Flutter", "Flask", "Python", "OpenCV", "MediaPipe"],
     status: "Prototype",
     category: "Computer Vision / Flutter Integration",
-    filters: ["Computer Vision", "Mobile App"]
+    filters: ["Computer Vision", "Mobile App"],
+    liveUrl: "#",
+    githubUrl: links.portfolioRepo,
+    caseStudy: {
+      problem: [
+        "Motion analysis is useful, but raw video processing can be difficult to present inside a clean app experience.",
+        "The prototype needs to bridge Flutter UI with Python-based computer vision logic.",
+        "Speed estimation requires clear visual feedback and understandable metrics."
+      ],
+      solution: [
+        "Connected the product concept around a Flutter interface and Flask backend for processing.",
+        "Used OpenCV and MediaPipe Pose as the computer vision direction for tracking movement.",
+        "Presented the output as analytics-style feedback rather than raw technical output only."
+      ],
+      features: ["Flutter frontend", "Flask processing backend", "Pose detection concept", "Video-based estimation", "Analytics-style display"],
+      highlights: ["Flutter and Python integration thinking", "OpenCV/MediaPipe workflow", "Prototype-friendly architecture"],
+      learned: ["AI prototypes need strong UI explanations.", "Computer vision output becomes more useful when visualized clearly.", "A clean app wrapper makes technical demos easier to understand."],
+      next: ["Improve calibration", "Add sample videos", "Create clearer accuracy notes"]
+    }
   }
 ];
 
@@ -117,7 +218,7 @@ function closeMenu() {
 
 function initials(value) {
   return value
-    .replace(/[—/&]/g, " ")
+    .replace(/[-/&]/g, " ")
     .split(" ")
     .filter(Boolean)
     .slice(0, 2)
@@ -155,13 +256,16 @@ function projectMatches(project) {
 function renderProjects() {
   projectGrid.innerHTML = projects
     .filter(projectMatches)
-    .map((project, index) => {
+    .map((project) => {
       const originalIndex = projects.indexOf(project);
       return `
         <article class="project-card">
           <div class="project-media">
-            <img src="${project.image}" alt="${project.shortTitle} project preview" loading="lazy" onerror="this.remove(); this.parentElement.insertAdjacentHTML('beforeend', '<span class=&quot;project-initials&quot;>${initials(project.shortTitle)}</span>');" />
-            <button class="overlay-link" type="button" data-project="${originalIndex}">Case Study ↗</button>
+            <img src="${project.image}" alt="${project.shortTitle} project showcase cover" loading="lazy" data-fallback="${initials(project.shortTitle)}" />
+            <button class="overlay-link" type="button" data-project="${originalIndex}">
+              ${icon("external")}
+              Case Study
+            </button>
           </div>
           <div class="project-body">
             <h3>${project.title}</h3>
@@ -172,8 +276,8 @@ function renderProjects() {
             <p>${project.description}</p>
             <div class="chips">${project.tech.map((tech) => `<span class="chip">${tech}</span>`).join("")}</div>
             <div class="project-actions">
-              <a class="btn btn-ghost" href="#">Live</a>
-              <a class="btn btn-ghost" href="#">GitHub</a>
+              <a class="btn btn-ghost" href="${project.liveUrl}" aria-label="Open ${project.shortTitle} live demo">${icon("external")}Live</a>
+              <a class="btn btn-ghost" href="${project.githubUrl}" aria-label="Open ${project.shortTitle} GitHub link">${icon("github")}GitHub</a>
               <button class="btn" type="button" data-project="${originalIndex}">Case Study</button>
             </div>
           </div>
@@ -183,41 +287,8 @@ function renderProjects() {
     .join("");
 }
 
-function caseStudyList(project, type) {
-  const maps = {
-    problem: [
-      "Manual workflows make business reporting slow and error-prone.",
-      "Owners need clear visibility over users, roles, subscriptions, attendance, and financial activity.",
-      "A practical system must stay simple for staff while still supporting future growth."
-    ],
-    solution: [
-      `A focused ${project.category.toLowerCase()} experience with clean screens and reusable workflow patterns.`,
-      "Role-aware dashboards that separate daily operations from admin-level decisions.",
-      "A data model planned around real users, frequent actions, and audit-friendly business records."
-    ],
-    features: [
-      "Authentication and role-based navigation",
-      "Responsive dashboard views for operations and management",
-      "Structured records, status badges, search-friendly lists, and business summaries",
-      "Future-ready demo, reporting, and deployment path"
-    ],
-    highlights: [
-      `Tech stack: ${project.tech.join(", ")}`,
-      "Component thinking for reusable cards, filters, forms, and dashboard modules",
-      "Attention to mobile-first layouts and production-readiness details"
-    ],
-    learned: [
-      "Good SaaS products need strong domain understanding before adding features.",
-      "Dashboards are most useful when they reduce repeated decisions for the business owner.",
-      "Clean UI matters most when it helps staff complete real daily workflows faster."
-    ],
-    next: [
-      "Add richer analytics and exportable reports",
-      "Improve onboarding and empty states",
-      "Connect a live demo environment and real project media"
-    ]
-  };
-  return maps[type].map((item) => `<li>${item}</li>`).join("");
+function listItems(items) {
+  return items.map((item) => `<li>${item}</li>`).join("");
 }
 
 function openCaseStudy(index) {
@@ -232,17 +303,17 @@ function openCaseStudy(index) {
     <h3>Tech Stack</h3>
     <div class="chips">${project.tech.map((tech) => `<span class="chip">${tech}</span>`).join("")}</div>
     <h3>Problem</h3>
-    <ul>${caseStudyList(project, "problem")}</ul>
+    <ul>${listItems(project.caseStudy.problem)}</ul>
     <h3>Solution</h3>
-    <ul>${caseStudyList(project, "solution")}</ul>
+    <ul>${listItems(project.caseStudy.solution)}</ul>
     <h3>Key Features</h3>
-    <ul>${caseStudyList(project, "features")}</ul>
+    <ul>${listItems(project.caseStudy.features)}</ul>
     <h3>Technical Highlights</h3>
-    <ul>${caseStudyList(project, "highlights")}</ul>
+    <ul>${listItems(project.caseStudy.highlights)}</ul>
     <h3>What I Learned</h3>
-    <ul>${caseStudyList(project, "learned")}</ul>
+    <ul>${listItems(project.caseStudy.learned)}</ul>
     <h3>Next Improvements</h3>
-    <ul>${caseStudyList(project, "next")}</ul>
+    <ul>${listItems(project.caseStudy.next)}</ul>
   `;
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
@@ -259,9 +330,9 @@ function closeCaseStudy() {
 function renderTestimonial() {
   const item = testimonials[activeTestimonial];
   testimonialCard.innerHTML = `
-    <div class="stars" aria-label="Five star sample rating">★★★★★</div>
+    <div class="stars" aria-label="Five star sample rating">*****</div>
     <div class="client-avatar" aria-hidden="true">${initials(item.name)}</div>
-    <blockquote>“${item.text}”</blockquote>
+    <blockquote>"${item.text}"</blockquote>
     <h3>${item.name}</h3>
     <p>${item.role}</p>
   `;
@@ -283,10 +354,11 @@ function validateForm(event) {
 
   fields.forEach((field) => {
     const error = field.parentElement.querySelector(".error");
+    const label = field.parentElement.firstChild.textContent.trim();
     error.textContent = "";
 
     if (!field.value.trim()) {
-      error.textContent = `${field.parentElement.firstChild.textContent.trim()} is required.`;
+      error.textContent = `${label} is required.`;
       valid = false;
     } else if (field.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())) {
       error.textContent = "Enter a valid email address.";
@@ -317,11 +389,22 @@ function setActiveNavLink() {
   });
 }
 
+function installImageFallbacks() {
+  projectGrid.querySelectorAll("img").forEach((image) => {
+    image.addEventListener("error", () => {
+      const fallback = document.createElement("span");
+      fallback.className = "project-initials";
+      fallback.textContent = image.dataset.fallback || "KS";
+      image.replaceWith(fallback);
+    }, { once: true });
+  });
+}
+
 menuToggle.addEventListener("click", openMenu);
 menuClose.addEventListener("click", closeMenu);
 
 menu.addEventListener("click", (event) => {
-  if (event.target.matches("a")) {
+  if (event.target.closest("a")) {
     closeMenu();
   }
 });
@@ -339,6 +422,7 @@ filters.addEventListener("click", (event) => {
   activeFilter = button.dataset.filter;
   renderFilters();
   renderProjects();
+  installImageFallbacks();
 });
 
 projectGrid.addEventListener("click", (event) => {
@@ -377,12 +461,16 @@ backToTop.addEventListener("click", () => {
 
 window.addEventListener("scroll", setActiveNavLink, { passive: true });
 
-document.querySelectorAll('a[href="#"]').forEach((link) => {
-  link.addEventListener("click", (event) => event.preventDefault());
+document.addEventListener("click", (event) => {
+  const placeholderLink = event.target.closest('a[href="#"]');
+  if (placeholderLink) {
+    event.preventDefault();
+  }
 });
 
 renderSkills();
 renderFilters();
 renderProjects();
+installImageFallbacks();
 renderTestimonial();
 setActiveNavLink();

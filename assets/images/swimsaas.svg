@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#17171d"/>
+  <g opacity=".14" stroke="#00ff8a"><path d="M0 150h1200M0 300h1200M0 450h1200M0 600h1200"/><path d="M180 0v800M360 0v800M540 0v800M720 0v800M900 0v800"/></g>
+  <rect x="80" y="80" width="1040" height="640" rx="32" fill="#1d1d24" stroke="#00ff8a" stroke-width="4"/>
+  <text x="120" y="165" fill="#00ff8a" font-family="monospace" font-size="56" font-weight="900">SwimSaaS</text>
+  <text x="120" y="214" fill="#b7b7c3" font-family="Arial" font-size="28">Academy dashboard / attendance / finance</text>
+  <rect x="120" y="270" width="290" height="175" rx="18" fill="#202027" stroke="#34343c"/>
+  <rect x="455" y="270" width="290" height="175" rx="18" fill="#202027" stroke="#34343c"/>
+  <rect x="790" y="270" width="290" height="175" rx="18" fill="#202027" stroke="#34343c"/>
+  <path d="M150 390c50-55 105 55 155 0s105 55 155 0" fill="none" stroke="#00ff8a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="535" cy="350" r="44" fill="none" stroke="#00ff8a" stroke-width="10"/>
+  <path d="M535 394v44M505 438h60" stroke="#00ff8a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M845 400h185M845 355h145M845 310h105" stroke="#00ff8a" stroke-width="14" stroke-linecap="round"/>
+  <rect x="120" y="500" width="960" height="140" rx="18" fill="#101014" stroke="#34343c"/>
+  <path d="M170 600h120M340 560h120M510 620h120M680 540h120M850 585h120" stroke="#00ff8a" stroke-width="16" stroke-linecap="round"/>
+</svg>

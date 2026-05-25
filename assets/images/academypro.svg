@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#17171d"/>
+  <rect x="80" y="80" width="1040" height="640" rx="32" fill="#1d1d24" stroke="#00ff8a" stroke-width="4"/>
+  <text x="120" y="165" fill="#00ff8a" font-family="monospace" font-size="56" font-weight="900">AcademyPro</text>
+  <text x="120" y="214" fill="#b7b7c3" font-family="Arial" font-size="28">Multi-tenant admin / RLS / audit logs</text>
+  <rect x="120" y="280" width="245" height="340" rx="22" fill="#101014" stroke="#34343c"/>
+  <rect x="410" y="280" width="670" height="340" rx="22" fill="#202027" stroke="#34343c"/>
+  <path d="M165 345h150M165 405h110M165 465h140M165 525h90" stroke="#00ff8a" stroke-width="14" stroke-linecap="round"/>
+  <g fill="none" stroke="#00ff8a" stroke-width="8">
+    <rect x="465" y="340" width="150" height="95" rx="18"/>
+    <rect x="655" y="340" width="150" height="95" rx="18"/>
+    <rect x="845" y="340" width="150" height="95" rx="18"/>
+  </g>
+  <path d="M490 545h520M490 585h390" stroke="#00ff8a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M760 530l46 28v52l-46 28-46-28v-52l46-28Z" fill="#101014" stroke="#00ff8a" stroke-width="8"/>
+  <path d="M760 570v35" stroke="#00ff8a" stroke-width="8" stroke-linecap="round"/>
+</svg>

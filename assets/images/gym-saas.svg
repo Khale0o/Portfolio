@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#17171d"/>
+  <rect x="80" y="80" width="1040" height="640" rx="32" fill="#1d1d24" stroke="#00ff8a" stroke-width="4"/>
+  <text x="120" y="165" fill="#00ff8a" font-family="monospace" font-size="56" font-weight="900">Gym SaaS</text>
+  <text x="120" y="214" fill="#b7b7c3" font-family="Arial" font-size="28">Memberships / NFC / QR / workouts / finance</text>
+  <rect x="130" y="300" width="420" height="305" rx="22" fill="#202027" stroke="#34343c"/>
+  <rect x="600" y="300" width="470" height="305" rx="22" fill="#101014" stroke="#34343c"/>
+  <path d="M220 455h240M220 395v120M460 395v120" stroke="#00ff8a" stroke-width="22" stroke-linecap="round"/>
+  <path d="M185 455h35M460 455h35" stroke="#00ff8a" stroke-width="38" stroke-linecap="round"/>
+  <circle cx="700" cy="405" r="54" fill="none" stroke="#00ff8a" stroke-width="12"/>
+  <path d="M820 370h180M820 430h130M655 545h360" stroke="#00ff8a" stroke-width="14" stroke-linecap="round"/>
+  <rect x="680" y="515" width="70" height="70" rx="12" fill="#00ff8a"/>
+</svg>
