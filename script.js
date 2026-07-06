@@ -347,34 +347,7 @@ function showTestimonial(direction) {
   renderTestimonial();
 }
 
-function validateForm(event) {
-  event.preventDefault();
-  const fields = [...contactForm.querySelectorAll("input, select, textarea")];
-  let valid = true;
 
-  fields.forEach((field) => {
-    const error = field.parentElement.querySelector(".error");
-    const label = field.parentElement.firstChild.textContent.trim();
-    error.textContent = "";
-
-    if (!field.value.trim()) {
-      error.textContent = `${label} is required.`;
-      valid = false;
-    } else if (field.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())) {
-      error.textContent = "Enter a valid email address.";
-      valid = false;
-    }
-  });
-
-  const status = contactForm.querySelector(".form-status");
-  status.textContent = valid
-    ? "Message UI submitted successfully. This portfolio currently uses a front-end only contact form."
-    : "";
-
-  if (valid) {
-    contactForm.reset();
-  }
-}
 
 function setActiveNavLink() {
   const sections = [...document.querySelectorAll("main section[id], header[id]")];
@@ -453,7 +426,64 @@ dots.addEventListener("click", (event) => {
   renderTestimonial();
 });
 
-contactForm.addEventListener("submit", validateForm);
+emailjs.init({
+    publicKey: "xZ77FASx4p7NnVQLo",
+});
+
+contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const fields = [...contactForm.querySelectorAll("input, select, textarea")];
+    let valid = true;
+
+    fields.forEach((field) => {
+        const error = field.parentElement.querySelector(".error");
+        if (error) error.textContent = "";
+
+        const label = field.parentElement.firstChild.textContent.trim();
+
+        if (!field.value.trim()) {
+            if (error) error.textContent = `${label} is required.`;
+            valid = false;
+        } else if (
+            field.type === "email" &&
+            !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())
+        ) {
+            if (error) error.textContent = "Enter a valid email address.";
+            valid = false;
+        }
+    });
+
+    if (!valid) return;
+
+    const status = contactForm.querySelector(".form-status");
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+    submitBtn.disabled = true;
+    status.textContent = "Sending...";
+
+    try {
+        await emailjs.send(
+            "service_7avqs28",
+            "template_kk25l6s",
+            {
+                name: contactForm.querySelector('[name="name"]').value,
+                email: contactForm.querySelector('[name="email"]').value,
+                type: contactForm.querySelector('[name="type"]').value,
+                message: contactForm.querySelector('[name="message"]').value
+            }
+        );
+
+        status.textContent = "✅ Message sent successfully!";
+        contactForm.reset();
+
+    } catch (error) {
+        console.error(error);
+        status.textContent = "❌ Failed to send message.";
+    }
+
+    submitBtn.disabled = false;
+});
 
 backToTop.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
