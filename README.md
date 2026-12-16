@@ -10,12 +10,10 @@ The gallery supports direct links such as /#project-qaid-al-tahqiq. [View the po
 
 ## Browser demos
 
-- [Qaid Al-Tahqiq](https://khaledshrief.vercel.app/demos/qaid/) adapts the opening six stations of the Arabic detective game for the web. The Android app contains the complete case.
-- [Barber](https://khaledshrief.vercel.app/demos/barber/) demonstrates checkout, receipts and per-barber totals using sample data in browser storage.
 - [Easy Swim](https://swimsaas-production.web.app/) is the multi-academy platform. [Swim Academy Manager](https://swim-38b51.web.app/) is the separate single-academy application.
 - [Apex Gym](https://apex-gym-system.firebaseapp.com/#/member-app), [APEX Solutions](https://apexsolutionseg.vercel.app) and [Leaf & Loom](https://book-app-three-sable.vercel.app) run on their own deployments.
 
-Serve the root over HTTP to test the demos locally. Use a clean browser profile to test a first visit.
+The project cards link to external deployments. Serve the portfolio over HTTP to check navigation and the CV link locally.
 
 ## Checks
 
