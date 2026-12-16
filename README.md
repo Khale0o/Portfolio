@@ -1,20 +1,29 @@
-# Khaled Shrief — portfolio
+# Khaled Shrief Abdelmoneim
 
-Static portfolio built with HTML, CSS and JavaScript. No build step required. Serve the repository root with a static file server and open index.html.
+**Flutter Developer · Cairo, Egypt**
 
-## Project gallery
+I build mobile apps and web dashboards for swimming academies and gyms. My work ranges from recording attendance at the pool to keeping an Arabic detective game playable without an internet connection.
 
-Edit the projects array in script.js. Each entry includes a stable ID, technical case study, stack, category and filter tags. Only add a live URL or GitHub repository when the destination is public. Cards and case studies omit unavailable links. Private app source and client data stay out of this repository.
+[Portfolio](https://khaledshrief.vercel.app/#projects) · [Flutter CV](https://khaledshrief.vercel.app/cv/Khaled-Shrief-Flutter-Developer.pdf?v=7) · [LinkedIn](https://www.linkedin.com/in/khaled-shrief-61098033a/) · [Email](mailto:Khaled74for@gmail.com)
 
-The gallery supports direct links such as /#project-qaid-al-tahqiq. [View the portfolio](https://khaledshrief.vercel.app/#projects) or [open the Flutter CV](https://khaledshrief.vercel.app/cv/Khaled-Shrief-Flutter-Developer.pdf).
+## Selected work
 
-## Browser demos
+| Project | What I built | Links |
+| --- | --- | --- |
+| Easy Swim | A Flutter Web platform for attendance, billing and evaluations across two academies serving 250+ swimmers. | [Website](https://swimsaas-production.web.app/) |
+| Swim Academy Manager | A separate app for one academy with 50+ active swimmers, their parents and coaches. | [Source](https://github.com/Khale0o/SwimSaaS) · [App](https://swim-38b51.web.app/) |
+| Apex Gym | Member check-ins, occupancy and sales tools for three gyms at ApexSolutions EG. | [Prototype](https://github.com/Khale0o/gym) · [Member app](https://apex-gym-system.firebaseapp.com/#/member-app) |
+| قيد التحقيق | An offline Android investigation game with Arabic dialogue, local audio and video, JSON puzzle rules and SQLite progress saves. | [Case study](https://khaledshrief.vercel.app/#project-qaid-al-tahqiq) |
+| Salon Pro | Barbershop checkout, PDF receipts, staff accounts and local SQLite reporting. | [Source](https://github.com/Khale0o/Barber) · [App](https://salon-pro-khaled.vercel.app/) |
+| Leaf & Loom | Book discovery, session recovery and shopping cart state backed by a REST API. | [Source](https://github.com/Khale0o/BookApp) · [App](https://book-app-three-sable.vercel.app/) |
+| APEX Solutions | The company's Next.js website, including the project carousel and inquiry form. | [Source](https://github.com/Khale0o/apex-solutions-website) · [Website](https://apexsolutionseg.vercel.app/) |
 
-- [Easy Swim](https://swimsaas-production.web.app/) is the multi-academy platform. [Swim Academy Manager](https://swim-38b51.web.app/) is the separate single-academy application.
-- [Apex Gym](https://apex-gym-system.firebaseapp.com/#/member-app), [APEX Solutions](https://apexsolutionseg.vercel.app) and [Leaf & Loom](https://book-app-three-sable.vercel.app) run on their own deployments.
+## Development
 
-The project cards link to external deployments. Serve the portfolio over HTTP to check navigation and the CV link locally.
+- **Flutter and Dart** · Riverpod, Provider, go_router, RTL layouts, unit and widget testing
+- **Data** · Firebase Authentication, Cloud Firestore, SQLite, REST APIs and Dio
+- **Web and delivery** · Next.js, TypeScript, GitHub Actions, Firebase Hosting and Vercel
 
-## Checks
+## Running the portfolio locally
 
-Run node --check script.js. Verify filters, direct links, keyboard navigation, contact links and responsive layouts. EmailJS handles contact submissions. Project covers are local CSS compositions and do not require an image service.
+Serve the repo root with `python -m http.server 8000` and open `http://localhost:8000`. There is no build step. Edit the project data in `script.js` and check it with `node --check script.js`. Verify keyboard navigation, mobile layout and direct project links before publishing.

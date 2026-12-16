@@ -57,10 +57,10 @@ const projects = [
   },
   {
     id:"barber",title:"Barber Management",category:"Offline business app",groups:["Flutter"],
-    tech:["Flutter","SQLite","Provider"],repo:"Barber",
+    tech:["Flutter","SQLite","Provider"],repo:"Barber",live:"https://salon-pro-khaled.vercel.app/",
     intro:"An offline checkout and reporting app for barbershops. Each invoice links a barber to the services sold, discounts and payment method.",
     task:"At closing time, the owner needs to reconcile receipts with each barber’s sales, advances and deductions, even when the shop is offline.",
-    build:["Stored invoices and staff transactions locally in SQLite. Used Provider to update Flutter views and generated printable PDF receipts."]
+    build:["Stored invoices and staff transactions locally in SQLite. Used Provider to update Flutter views and generated printable PDF receipts.","The web release uses the Flutter app with SQLite in browser storage. File backups are available in the desktop app."]
   },
   {
     id:"speed",title:"Human Speed Detection",category:"Computer vision",groups:["Flutter","IoT & Vision"],
