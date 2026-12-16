@@ -1,58 +1,13 @@
-# Khaled Shrief Portfolio
+# Khaled Shrief — portfolio
 
-A polished, premium, mobile-first personal developer portfolio for Khaled Shrief, a Flutter Developer & SaaS Builder. The site uses a dark neon-green identity, local SVG project covers, dynamic project cards, skills tabs, case-study modals, testimonials, and a front-end only contact form.
+Static portfolio built with HTML, CSS and JavaScript. No build step required. Serve the repository root with a static file server and open index.html.
 
-This project uses only vanilla HTML, CSS, and JavaScript with no build tools.
+## Project gallery
 
-## Tech Stack
+Edit the projects array in script.js. Each entry includes a stable ID, technical case study, stack, category and filter tags. Only add a live URL or GitHub repository when the destination is public. Cards and case studies omit unavailable links. Private app source and client data stay out of this repository.
 
-- HTML
-- CSS
-- JavaScript
-- Local SVG assets
-- Google Fonts CDN
+The gallery supports direct links such as /#project-qaid-al-tahqiq. Live demos include Easy Swim, Apex Gym, APEX Solutions and Leaf & Loom. Swim Academy Manager is a separate single-academy project.
 
-## Features
+## Checks
 
-- Mobile-first responsive portfolio layout
-- Dark neon-green developer brand system
-- Accessible sticky navigation and animated mobile menu
-- Polished hero section with local developer avatar SVG
-- Iconized CTA and social buttons
-- Stats section
-- Premium neon timeline cards
-- Skills category tabs
-- Dynamic project rendering from a JavaScript array
-- Project filtering without page reload
-- Local SVG project showcase covers
-- Graceful missing-image fallback
-- Project case-study modal
-- Live demos section
-- Services conversion section
-- Testimonial slider with replaceable sample feedback
-- Front-end contact form validation
-- Footer with social links and back-to-top button
-- SEO title, meta description, Open Graph placeholder, favicon, semantic sections, focus states, and skip link
-
-## Folder Structure
-
-```text
-.
-├── assets/
-│   ├── icons/
-│   │   ├── favicon.svg
-│   │   └── og-image.svg
-│   └── images/
-│       ├── academypro.svg
-│       ├── gym-saas.svg
-│       ├── hero-avatar.svg
-│       ├── smart-parking.svg
-│       ├── speed-detection.svg
-│       └── swimsaas.svg
-├── cv/
-│   └── .gitkeep
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
-```
+Run node --check script.js. Verify filters, direct links, keyboard navigation, contact links and responsive layouts. EmailJS handles contact submissions. Project covers are local CSS compositions and do not require an image service.

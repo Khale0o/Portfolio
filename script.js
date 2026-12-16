@@ -1,180 +1,73 @@
-const links = {
-  githubProfile: "https://github.com/Khale0o",
-  portfolioRepo: "https://github.com/Khale0o/Portfolio",
-  linkedIn: "#",
-  whatsapp: "#",
-  telegram: "#",
-  email: "khaled@example.com"
-};
-
-const icon = (name) => `<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
-
 const skills = {
-  "Mobile & Frontend": ["Flutter", "Dart", "Responsive UI", "Dashboard UX"],
-  "Backend & Database": ["Firebase Auth", "Cloud Firestore", "Firebase Hosting", "Supabase", "PostgreSQL", "RLS", "REST APIs"],
-  "SaaS & Product": ["SaaS Architecture", "Multi-tenant Systems", "Role-based Access", "Business Dashboards", "Subscription Systems"],
-  "AI / Computer Vision": ["Python", "Flask", "OpenCV", "MediaPipe"],
-  "Tools & Deployment": ["Git", "GitHub", "VS Code", "Deployment", "Debugging"]
+  "Flutter": ["Dart", "Android & iOS", "Flutter Web", "Riverpod", "Provider", "go_router"],
+  "Backend & data": ["Firebase Auth", "Cloud Firestore", "SQLite", "REST APIs", "Dio", "Supabase"],
+  "Web": ["Next.js", "TypeScript", "Responsive layouts", "EmailJS", "Firebase Hosting", "Vercel"],
+  "Engineering": ["Clean Architecture", "SOLID", "Git", "GitHub Actions", "Unit tests", "Widget tests"]
 };
-
+const icon = name => `<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
 const projects = [
   {
-    title: "SwimSaaS - Swimming Academy Management SaaS",
-    shortTitle: "SwimSaaS",
-    image: "assets/images/swimsaas.svg",
-    description: "Multi-role academy management system with Firebase Auth, Firestore, swimmers, parents, attendance, subscriptions, finance, parent dashboard, realtime attendance history, and responsive web dashboard.",
-    tech: ["Flutter", "Firebase Auth", "Firestore", "Responsive Web", "SaaS"],
-    status: "In production-readiness development",
-    category: "SaaS / Academy Management",
-    filters: ["SaaS", "Firebase"],
-    liveUrl: "#",
-    githubUrl: links.portfolioRepo,
-    caseStudy: {
-      problem: [
-        "Swimming academies often manage swimmers, parents, attendance, payments, and subscriptions across disconnected tools.",
-        "Coaches and admins need fast daily workflows without losing visibility into finance and attendance history.",
-        "Parents need clean access to relevant swimmer data without exposing admin-only operations."
-      ],
-      solution: [
-        "Designed a multi-role Flutter and Firebase system around academy workflows: admin, coach, parent, and swimmer records.",
-        "Structured Firestore collections for attendance, subscriptions, finance, and parent-facing history.",
-        "Built the dashboard direction around quick scanning, responsive layouts, and production-readiness details."
-      ],
-      features: ["Firebase Auth roles", "Realtime attendance history", "Swimmer and parent profiles", "Subscription and finance modules", "Responsive admin dashboard"],
-      highlights: ["Firestore data modeling for operational records", "Role-based screens and protected flows", "Mobile-first UI that also scales into a web dashboard"],
-      learned: ["Domain knowledge makes dashboard decisions sharper.", "Attendance and finance flows need simple states, not overcomplicated screens.", "Production readiness starts with clean roles and data boundaries."],
-      next: ["Add richer analytics", "Connect demo data", "Polish exportable finance reports"]
-    }
+    id:"easy-swim", title:"Easy Swim", category:"Multi-academy SaaS", groups:["Web","Flutter","SaaS"],
+    tech:["Flutter Web","Riverpod","Firestore","Firebase Auth"],live:"https://swimsaas-production.web.app/",
+    intro:"Two academies use Easy Swim to manage attendance, subscriptions and evaluations for over 250 swimmers.",
+    task:"Coaches need the right group list at the pool. Parents need updates about their own children, while managers need a view across groups.",
+    build:["Built an Arabic, right-to-left Flutter Web interface with separate workspaces for staff, coaches and parents.","Organized Firestore data by academy and used Firebase Authentication to identify each user. Membership determines the groups and records shown in the interface.","Used Riverpod to manage the active academy, attendance records, evaluations and billing views."]
   },
   {
-    title: "AcademyPro - Multi-tenant Academy Management Platform",
-    shortTitle: "AcademyPro",
-    image: "assets/images/academypro.svg",
-    description: "Academy SaaS with Supabase backend, RLS security, audit logs, role-based access, multi-academy separation, admin dashboard, and production hardening.",
-    tech: ["Flutter", "Supabase", "PostgreSQL", "RLS", "Audit Logs"],
-    status: "Advanced prototype",
-    category: "SaaS / Multi-tenant Platform",
-    filters: ["SaaS"],
-    liveUrl: "#",
-    githubUrl: links.portfolioRepo,
-    caseStudy: {
-      problem: [
-        "A SaaS academy platform needs strict separation between academies while keeping shared product logic maintainable.",
-        "Admin teams need audit trails and role permissions before a system can be trusted with real operations.",
-        "The platform must support future onboarding for multiple businesses."
-      ],
-      solution: [
-        "Planned a Supabase and PostgreSQL architecture with tenant-aware records and RLS policies.",
-        "Mapped admin dashboard modules around users, roles, audit logs, and academy settings.",
-        "Focused the prototype on security, separation, and production hardening rather than only UI screens."
-      ],
-      features: ["Multi-academy separation", "RLS-aware database model", "Audit log planning", "Role-based dashboard", "Admin tools"],
-      highlights: ["PostgreSQL schema thinking", "Supabase security rules", "Reusable SaaS dashboard patterns"],
-      learned: ["Multi-tenant products need security decisions early.", "Audit logs are product features, not just backend details.", "Clean admin UX reduces operational support later."],
-      next: ["Expand onboarding", "Add billing-ready tenant settings", "Create seeded demo accounts"]
-    }
+    id:"apex-gym",title:"Apex Gym",category:"ApexSolutions EG · Member app",groups:["Flutter","SaaS","Web"],
+    tech:["Flutter","Riverpod","Firestore","go_router"],live:"https://apex-gym-system.firebaseapp.com/#/member-app",repo:"gym",codeLabel:"Prototype",
+    intro:"A member app and operations dashboard for three gyms. Staff can track occupancy, manage memberships and record sales.",
+    task:"A receptionist, a coach and a member all need different information during the same gym visit.",
+    build:["Built the member experience and staff dashboard as part of my work at ApexSolutions EG.","Connected check-ins to live occupancy data with Firestore and Riverpod. Staff views cover attendance, member records and point-of-sale activity.","Separated member navigation from staff controls using role-specific routes. The public repository shows the prototype."]
   },
   {
-    title: "Smart Parking System - Graduation Project",
-    shortTitle: "Smart Parking",
-    image: "assets/images/smart-parking.svg",
-    description: "Flutter and Firebase smart parking system with booking flow, QR generation, Firestore data, parking slots, analytics dashboard, and planned IoT integration with Arduino/ESP32-CAM.",
-    tech: ["Flutter", "Firebase", "Firestore", "QR", "IoT Concept", "Analytics"],
-    status: "Graduation project",
-    category: "Mobile App / IoT / Firebase",
-    filters: ["Firebase", "Mobile App", "IoT"],
-    liveUrl: "#",
-    githubUrl: links.portfolioRepo,
-    caseStudy: {
-      problem: [
-        "Drivers need a simple way to reserve parking slots and confirm booking status.",
-        "Parking operators need visibility into availability, usage, and booking activity.",
-        "The system needs a path toward IoT validation without making the app experience complicated."
-      ],
-      solution: [
-        "Built the concept around Flutter screens, Firebase data, QR-based booking confirmation, and dashboard analytics.",
-        "Planned slot states and booking flows that can later connect to Arduino or ESP32-CAM signals.",
-        "Kept the product direction practical for a graduation demo and future hardware integration."
-      ],
-      features: ["Slot booking flow", "QR generation", "Firestore records", "Analytics dashboard", "IoT integration concept"],
-      highlights: ["Realtime Firebase state", "Mobile booking UX", "Hardware-ready data flow planning"],
-      learned: ["IoT projects need clear app states before hardware complexity.", "QR flows make demos easier to validate.", "Analytics can explain the project value quickly."],
-      next: ["Connect real hardware signals", "Add operator reports", "Improve live slot visualization"]
-    }
+    id:"qaid-al-tahqiq",title:"Qaid Al-Tahqiq",category:"قيد التحقيق · Android game",groups:["Flutter","Games"],
+    tech:["Flutter","Dart","SQLite","JSON","RTL"],
+    intro:"An Arabic detective game that runs offline. Players compare witness accounts, inspect evidence and test a theory before making an accusation.",
+    task:"A player should be able to close a case file mid-investigation and return to the same clues, even in airplane mode.",
+    build:["Separated case content from Flutter screens. JSON defines clues, puzzle conditions and the sequence that unlocks new evidence.","Saved progress in SQLite and packaged audio, video and documents locally. An Arabic RTL viewer supports replay, seeking and document zoom.","Tested case progression and resets with Flutter and Python. Verified offline play on Android 14, including a restart during an investigation."]
   },
   {
-    title: "Gym Management SaaS",
-    shortTitle: "Gym SaaS",
-    image: "assets/images/gym-saas.svg",
-    description: "Multi-tenant gym management SaaS concept with member subscriptions, attendance, NFC/QR check-in, workout tracking, owner dashboard, staff management, and finance modules.",
-    tech: ["Flutter", "Firebase/Supabase", "NFC", "QR", "SaaS Architecture"],
-    status: "Product concept",
-    category: "SaaS / Gym Management",
-    filters: ["SaaS", "Firebase"],
-    liveUrl: "#",
-    githubUrl: links.portfolioRepo,
-    caseStudy: {
-      problem: [
-        "Small and mid-size gyms need a clear way to manage memberships, check-ins, staff, and subscription status.",
-        "Owners need dashboards that show business health without digging through spreadsheets.",
-        "Members and staff need quick check-in options that fit real front-desk workflows."
-      ],
-      solution: [
-        "Planned a SaaS product around memberships, NFC/QR check-in, owner dashboards, and finance modules.",
-        "Designed the concept to support multi-tenant expansion and role-based access.",
-        "Focused on simple daily operations backed by scalable architecture decisions."
-      ],
-      features: ["Member subscriptions", "NFC/QR check-in", "Workout tracking concept", "Owner dashboard", "Staff management"],
-      highlights: ["Multi-tenant SaaS planning", "Check-in workflow design", "Finance and subscription modules"],
-      learned: ["Operational tools need fast repeated actions.", "Subscription visibility is central to gym management.", "Role boundaries matter for owners, staff, and members."],
-      next: ["Prototype member portal", "Create check-in demo", "Add subscription analytics"]
-    }
+    id:"swim-academy",title:"Swim Academy Manager",category:"Single-academy app",groups:["Flutter","Web"],
+    tech:["Flutter","Provider","Firebase Auth","Firestore"],repo:"SwimSaaS",
+    intro:"A separate app for one academy with more than 50 active swimmers, their parents and coaches.",
+    task:"A coach needs to mark attendance quickly after a session. A parent needs the latest evaluation without searching through a group chat.",
+    build:["Designed parent and coach views specifically for one academy. Each parent sees records linked to their swimmers.","Used Provider with Flutter and Firestore to keep attendance, evaluation history and subscription details up to date.","Added a coach approval step and directed each account to the appropriate dashboard after sign-in."]
   },
   {
-    title: "Human Speed Detection",
-    shortTitle: "Speed Detection",
-    image: "assets/images/speed-detection.svg",
-    description: "Computer vision prototype using Flutter frontend, Flask backend, OpenCV/MediaPipe Pose, and video-based human speed estimation.",
-    tech: ["Flutter", "Flask", "Python", "OpenCV", "MediaPipe"],
-    status: "Prototype",
-    category: "Computer Vision / Flutter Integration",
-    filters: ["Computer Vision", "Mobile App"],
-    liveUrl: "#",
-    githubUrl: links.portfolioRepo,
-    caseStudy: {
-      problem: [
-        "Motion analysis is useful, but raw video processing can be difficult to present inside a clean app experience.",
-        "The prototype needs to bridge Flutter UI with Python-based computer vision logic.",
-        "Speed estimation requires clear visual feedback and understandable metrics."
-      ],
-      solution: [
-        "Connected the product concept around a Flutter interface and Flask backend for processing.",
-        "Used OpenCV and MediaPipe Pose as the computer vision direction for tracking movement.",
-        "Presented the output as analytics-style feedback rather than raw technical output only."
-      ],
-      features: ["Flutter frontend", "Flask processing backend", "Pose detection concept", "Video-based estimation", "Analytics-style display"],
-      highlights: ["Flutter and Python integration thinking", "OpenCV/MediaPipe workflow", "Prototype-friendly architecture"],
-      learned: ["AI prototypes need strong UI explanations.", "Computer vision output becomes more useful when visualized clearly.", "A clean app wrapper makes technical demos easier to understand."],
-      next: ["Improve calibration", "Add sample videos", "Create clearer accuracy notes"]
-    }
-  }
-];
-
-const testimonials = [
-  {
-    text: "Clean communication, strong UI thinking, and a practical approach to turning business workflows into usable software.",
-    name: "Sample Client",
-    role: "Replaceable feedback placeholder"
+    id:"apex-web",title:"APEX Solutions",category:"ApexSolutions EG · Website",groups:["Web"],
+    tech:["Next.js","TypeScript","EmailJS","Framer Motion"],live:"https://apexsolutionseg.vercel.app",repo:"apex-solutions-website",
+    intro:"A responsive company website presenting APEX’s services, project work and contact options.",
+    task:"Visitors need to understand what the team builds and reach the right person from a phone or desktop.",
+    build:["Organized the site into reusable Next.js and TypeScript components for services, project previews and the delivery process.","Built the project carousel and integrated an EmailJS inquiry form with a separate WhatsApp contact option.","Refined the loading screen and brand assets for the published website."]
   },
   {
-    text: "Focused on solving real operational problems, not just building screens. The product thinking is clear.",
-    name: "Product Feedback",
-    role: "Replaceable feedback placeholder"
+    id:"leaf-loom",title:"Leaf & Loom",category:"Bookstore · Portfolio project",groups:["Flutter","Web"],
+    tech:["Flutter","Riverpod","Dio","GitHub Actions"],live:"https://book-app-three-sable.vercel.app",repo:"BookApp",
+    intro:"A bookstore app with searchable titles, book details, a persistent session and a shopping cart connected to a REST API.",
+    task:"The same catalog needs to work on phones and wide screens, including when a book cover is unavailable or an API request fails.",
+    build:["Kept network requests out of widgets by routing Riverpod state through repositories and a Dio API client.","Added cover fallbacks, paginated results, session recovery and cart validation. Checkout hands off to an external page.","Configured GitHub Actions to check formatting, analyze Dart code, run tests and build the Flutter web app."]
   },
   {
-    text: "Good understanding of dashboards, subscriptions, roles, and business systems for real-world use cases.",
-    name: "Business Owner",
-    role: "Replaceable feedback placeholder"
+    id:"smart-parking",title:"Smart Parking",category:"IoT · Graduation project, A+",groups:["Flutter","IoT & Vision"],
+    tech:["Flutter","Firebase","IoT","AI"],
+    intro:"A parking app that shows available spaces, lets drivers reserve a slot and generates a QR code for arrival.",
+    task:"A driver needs to know whether a space is available before approaching the entrance.",
+    build:["Connected parking sensors and embedded hardware to a Firebase backend that updates the Flutter interface.","Linked the reservation flow to a QR code and used occupancy data to predict availability."]
+  },
+  {
+    id:"barber",title:"Barber Management",category:"Offline business app",groups:["Flutter"],
+    tech:["Flutter","SQLite","Provider"],repo:"Barber",
+    intro:"An offline appointment book that keeps client details and service records on the shop’s device.",
+    task:"A booking should remain accessible even if the shop loses its internet connection.",
+    build:["Used SQLite to store appointments, customers and service records locally.","Separated Flutter screens from local data access and used Provider to refresh views as records change."]
+  },
+  {
+    id:"speed",title:"Human Speed Detection",category:"Computer vision",groups:["Flutter","IoT & Vision"],
+    tech:["Flutter","Python","Flask","OpenCV","MediaPipe"],
+    intro:"A Flutter interface for viewing movement speed estimates from video.",
+    task:"Movement analysis needs an interface that makes the result easier to read than a sequence of processed frames.",
+    build:["Connected the mobile interface to a Python and Flask API for processing video.","Used pose tracking to estimate movement across frames and present a speed estimate in the app."]
   }
 ];
 
@@ -189,27 +82,27 @@ const projectGrid = document.querySelector("#projectGrid");
 const modal = document.querySelector("#caseStudyModal");
 const modalContent = document.querySelector(".modal-content");
 const modalClose = document.querySelector(".modal-close");
-const testimonialCard = document.querySelector(".testimonial-card");
-const dots = document.querySelector(".dots");
 const contactForm = document.querySelector(".contact-form");
 const backToTop = document.querySelector(".back-to-top");
 
 let activeSkill = Object.keys(skills)[0];
 let activeFilter = "All";
-let activeTestimonial = 0;
 
 function setLocked(locked) {
   body.classList.toggle("locked", locked);
 }
 
 function openMenu() {
+  menu.inert = false;
   menu.classList.add("open");
+  menuClose.focus();
   menu.setAttribute("aria-hidden", "false");
   menuToggle.setAttribute("aria-expanded", "true");
   setLocked(true);
 }
 
 function closeMenu() {
+  menu.inert = true;
   menu.classList.remove("open");
   menu.setAttribute("aria-hidden", "true");
   menuToggle.setAttribute("aria-expanded", "false");
@@ -229,7 +122,7 @@ function initials(value) {
 
 function renderSkills() {
   skillTabs.innerHTML = Object.keys(skills)
-    .map((category) => `<button class="tab-btn ${category === activeSkill ? "active" : ""}" type="button" role="tab" aria-selected="${category === activeSkill}" data-skill="${category}">${category}</button>`)
+    .map((category) => `<button class="tab-btn ${category === activeSkill ? "active" : ""}" type="button" aria-pressed="${category === activeSkill}" data-skill="${category}">${category}</button>`)
     .join("");
 
   skillGrid.innerHTML = skills[activeSkill]
@@ -242,193 +135,145 @@ function renderSkills() {
     .join("");
 }
 
-function renderFilters() {
-  const filterNames = ["All", "SaaS", "Firebase", "Mobile App", "IoT", "Computer Vision"];
-  filters.innerHTML = filterNames
-    .map((name) => `<button class="filter-btn ${name === activeFilter ? "active" : ""}" type="button" data-filter="${name}">${name}</button>`)
-    .join("");
-}
 
-function projectMatches(project) {
-  return activeFilter === "All" || project.filters.includes(activeFilter);
+let currentSlide = 0;
+const featured = projects.filter(p=>["easy-swim","apex-gym","qaid-al-tahqiq","apex-web"].includes(p.id));
+const appRegions = [...document.querySelectorAll("header,main,footer")];
+const escapeText = value => value.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const art = {
+  "easy-swim":'<div class="lanes"></div><b>Easy<span>Swim</span></b>',
+  "apex-gym":'<i class="plate"></i><b>APEX <span>GYM</span></b>',
+  "qaid-al-tahqiq":'<i class="case-file"></i><b dir="rtl" lang="ar">قيد التحقيق</b>',
+  "swim-academy":'<i class="clock"></i><b>SWIM<br>ACADEMY</b>',
+  "apex-web":'<i class="prism"></i><b>APEX<small>SOLUTIONS</small></b>',
+  "leaf-loom":'<i class="books"></i><b>Leaf <em>&amp;</em> Loom</b>',
+  "smart-parking":'<b>P</b><i class="bays"></i>',
+  "barber":'<i class="pole"></i><b>Barber</b>',
+  "speed":'<i class="track"></i><b>Motion</b>'
+};
+const cover = p => `<span class="poster ${p.id}" aria-hidden="true">${art[p.id]}</span>`;
+const chips = p => `<div class="chips">${p.tech.map(x=>`<span class="chip">${escapeText(x)}</span>`).join("")}</div>`;
+function linksFor(p) {
+  const external=(url,label,type)=>`<a class="btn btn-ghost" href="${url}" target="_blank" rel="noopener noreferrer" aria-label="${escapeText(p.title)} - ${label}">${icon(type)}${label}</a>`;
+  return (p.live?external(p.live,p.id==="apex-web"?"Website":"Live demo","external"):"")+
+    (p.repo?external("https://github.com/Khale0o/"+p.repo,p.codeLabel||"GitHub","github"):"");
 }
-
-function renderProjects() {
-  projectGrid.innerHTML = projects
-    .filter(projectMatches)
-    .map((project) => {
-      const originalIndex = projects.indexOf(project);
-      return `
-        <article class="project-card">
-          <div class="project-media">
-            <img src="${project.image}" alt="${project.shortTitle} project showcase cover" loading="lazy" data-fallback="${initials(project.shortTitle)}" />
-            <button class="overlay-link" type="button" data-project="${originalIndex}">
-              ${icon("external")}
-              Case Study
-            </button>
-          </div>
-          <div class="project-body">
-            <h3>${project.title}</h3>
-            <div class="meta-row">
-              <span class="category">${project.category}</span>
-              <span class="badge">${project.status}</span>
-            </div>
-            <p>${project.description}</p>
-            <div class="chips">${project.tech.map((tech) => `<span class="chip">${tech}</span>`).join("")}</div>
-            <div class="project-actions">
-              <a class="btn btn-ghost" href="${project.liveUrl}" aria-label="Open ${project.shortTitle} live demo">${icon("external")}Live</a>
-              <a class="btn btn-ghost" href="${project.githubUrl}" aria-label="Open ${project.shortTitle} GitHub link">${icon("github")}GitHub</a>
-              <button class="btn" type="button" data-project="${originalIndex}">Case Study</button>
-            </div>
-          </div>
-        </article>
-      `;
-    })
-    .join("");
+function selectSlide(pos){
+  currentSlide=(pos+featured.length)%featured.length;
+  const p=featured[currentSlide];
+  document.getElementById("featurePanel").innerHTML=`<button type="button" data-project="${p.id}" aria-label="Read about ${escapeText(p.title)}">${cover(p)}<span class="spot-caption">${escapeText(p.title)} ${icon("external")}</span></button>`;
+  document.getElementById("featureCount").textContent=String(currentSlide+1).padStart(2,"0")+" / 0"+featured.length;
 }
-
-function listItems(items) {
-  return items.map((item) => `<li>${item}</li>`).join("");
+function renderFilters(){
+  const names=["All","Live demos","Flutter","SaaS","Web","Games","IoT & Vision"];
+  filters.innerHTML=names.map(k=>`<button class="filter-btn" data-filter="${escapeText(k)}" type="button">${escapeText(k)}</button>`).join("");
 }
-
-function openCaseStudy(index) {
-  const project = projects[index];
-  modalContent.innerHTML = `
-    <h2 id="modalTitle">${project.title}</h2>
-    <div class="meta-row">
-      <span class="category">${project.category}</span>
-      <span class="badge">${project.status}</span>
-    </div>
-    <p>${project.description}</p>
-    <h3>Tech Stack</h3>
-    <div class="chips">${project.tech.map((tech) => `<span class="chip">${tech}</span>`).join("")}</div>
-    <h3>Problem</h3>
-    <ul>${listItems(project.caseStudy.problem)}</ul>
-    <h3>Solution</h3>
-    <ul>${listItems(project.caseStudy.solution)}</ul>
-    <h3>Key Features</h3>
-    <ul>${listItems(project.caseStudy.features)}</ul>
-    <h3>Technical Highlights</h3>
-    <ul>${listItems(project.caseStudy.highlights)}</ul>
-    <h3>What I Learned</h3>
-    <ul>${listItems(project.caseStudy.learned)}</ul>
-    <h3>Next Improvements</h3>
-    <ul>${listItems(project.caseStudy.next)}</ul>
-  `;
+function renderProjects(){
+  filters.querySelectorAll("button").forEach(b=>{
+    const on=b.dataset.filter===activeFilter;
+    b.classList.toggle("active",on);
+    b.setAttribute("aria-pressed",String(on));
+  });
+  const list=projects.filter(p=>activeFilter==="All" || (activeFilter==="Live demos" && p.live) || p.groups.includes(activeFilter));
+  projectGrid.innerHTML=list.map(p=>`<article class="project-card">
+    <button class="cover-btn" type="button" data-project="${p.id}" aria-label="Read about ${escapeText(p.title)}">${cover(p)}</button>
+    <div class="project-body">
+      <span class="project-type">${escapeText(p.category)}</span>
+      <h3>${escapeText(p.title)}</h3>
+      <p>${escapeText(p.intro)}</p>${chips(p)}
+      <div class="project-actions">${linksFor(p)}
+      <button class="btn" type="button" data-project="${p.id}" aria-label="${escapeText(p.title)} case study">Case study</button></div>
+    </div></article>`).join("");
+}
+let previousFocus;
+function openCaseStudy(p){
+  if(!modal.classList.contains("open")) previousFocus=document.activeElement;
+  modalContent.innerHTML=`<p class="project-type">${escapeText(p.category)}</p>
+    <h2 id="modalTitle">${escapeText(p.title)}</h2><p>${escapeText(p.intro)}</p>${chips(p)}
+    <h3>The challenge</h3><p>${escapeText(p.task)}</p>
+    <h3>How I built it</h3><ul>${p.build.map(x=>`<li>${escapeText(x)}</li>`).join("")}</ul>
+    <div class="project-actions">${linksFor(p)}</div>`;
+  modal.inert=false;
   modal.classList.add("open");
-  modal.setAttribute("aria-hidden", "false");
+  modal.setAttribute("aria-hidden","false");
+  modal.querySelector(".modal-panel").scrollTop=0;
+  modalClose.focus({preventScroll:true});
+  appRegions.forEach(el=>el.inert=true);
   setLocked(true);
-  modalClose.focus();
 }
-
-function closeCaseStudy() {
+function dismiss(){
+  if(!modal.classList.contains("open"))return;
+  appRegions.forEach(el=>el.inert=false);
   modal.classList.remove("open");
-  modal.setAttribute("aria-hidden", "true");
+  modal.inert=true;
+  modal.setAttribute("aria-hidden","true");
   setLocked(false);
+  previousFocus?.focus({preventScroll:true});
 }
-
-function renderTestimonial() {
-  const item = testimonials[activeTestimonial];
-  testimonialCard.innerHTML = `
-    <div class="stars" aria-label="Five star sample rating">*****</div>
-    <div class="client-avatar" aria-hidden="true">${initials(item.name)}</div>
-    <blockquote>"${item.text}"</blockquote>
-    <h3>${item.name}</h3>
-    <p>${item.role}</p>
-  `;
-
-  dots.innerHTML = testimonials
-    .map((_, index) => `<button class="dot ${index === activeTestimonial ? "active" : ""}" type="button" aria-label="Show testimonial ${index + 1}" data-dot="${index}"></button>`)
-    .join("");
+function syncProject(){
+  const p=projects.find(p=>location.hash==="#project-"+p.id);
+  if(p)openCaseStudy(p);else dismiss();
 }
-
-function showTestimonial(direction) {
-  activeTestimonial = (activeTestimonial + direction + testimonials.length) % testimonials.length;
-  renderTestimonial();
-}
-
-
-
-function setActiveNavLink() {
-  const sections = [...document.querySelectorAll("main section[id], header[id]")];
-  const scrollPosition = window.scrollY + 130;
-
-  sections.forEach((section) => {
-    const link = document.querySelector(`.desktop-nav a[href="#${section.id}"]`);
-    if (!link) return;
-
-    const isActive = scrollPosition >= section.offsetTop && scrollPosition < section.offsetTop + section.offsetHeight;
-    link.classList.toggle("active", isActive);
-  });
-}
-
-function installImageFallbacks() {
-  projectGrid.querySelectorAll("img").forEach((image) => {
-    image.addEventListener("error", () => {
-      const fallback = document.createElement("span");
-      fallback.className = "project-initials";
-      fallback.textContent = image.dataset.fallback || "KS";
-      image.replaceWith(fallback);
-    }, { once: true });
-  });
-}
-
-menuToggle.addEventListener("click", openMenu);
-menuClose.addEventListener("click", closeMenu);
-
-menu.addEventListener("click", (event) => {
-  if (event.target.closest("a")) {
-    closeMenu();
+function closeCaseStudy(){
+  if(history.state?.overlay) history.back();
+  else {
+    history.replaceState(null,"","#projects");
+    dismiss();
+    document.getElementById("projects").scrollIntoView();
   }
-});
-
-skillTabs.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-skill]");
-  if (!button) return;
-  activeSkill = button.dataset.skill;
+}
+menuToggle.addEventListener("click",openMenu);
+menuClose.addEventListener("click",()=>{closeMenu();menuToggle.focus()});
+menu.addEventListener("click",e=>{if(e.target.closest("a"))closeMenu()});
+skillTabs.addEventListener("click",e=>{
+  const b=e.target.closest("[data-skill]");
+  if(!b)return;
+  activeSkill=b.dataset.skill;
   renderSkills();
+  skillTabs.querySelector(".active").focus({preventScroll:true});
 });
-
-filters.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-filter]");
-  if (!button) return;
-  activeFilter = button.dataset.filter;
-  renderFilters();
+filters.addEventListener("click",e=>{
+  const b=e.target.closest("[data-filter]");
+  if(!b)return;
+  activeFilter=b.dataset.filter;
   renderProjects();
-  installImageFallbacks();
 });
-
-projectGrid.addEventListener("click", (event) => {
-  const trigger = event.target.closest("[data-project]");
-  if (!trigger) return;
-  openCaseStudy(Number(trigger.dataset.project));
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-project]");
+  if(b){
+    history.pushState({overlay:true},"","#project-"+b.dataset.project);
+    syncProject();
+  }
+  const arrow=e.target.closest("[data-slide]");
+  if(arrow)selectSlide(currentSlide+Number(arrow.dataset.slide));
 });
-
-modalClose.addEventListener("click", closeCaseStudy);
-modal.addEventListener("click", (event) => {
-  if (event.target === modal) closeCaseStudy();
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") {
-    if (modal.classList.contains("open")) closeCaseStudy();
-    if (menu.classList.contains("open")) closeMenu();
+modalClose.addEventListener("click",closeCaseStudy);
+modal.addEventListener("click",e=>{if(e.target===modal)closeCaseStudy()});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){
+    if(modal.classList.contains("open"))closeCaseStudy();
+    else if(menu.classList.contains("open")){closeMenu();menuToggle.focus()}
+  }
+  const root=modal.classList.contains("open")?modal:menu.classList.contains("open")?menu:null;
+  if(root && e.key==="Tab"){
+    const controls=[...root.querySelectorAll("a[href],button")];
+    if(e.shiftKey&&document.activeElement===controls[0]){e.preventDefault();controls.at(-1).focus()}
+    if(!e.shiftKey&&document.activeElement===controls.at(-1)){e.preventDefault();controls[0].focus()}
   }
 });
-
-document.querySelector(".prev").addEventListener("click", () => showTestimonial(-1));
-document.querySelector(".next").addEventListener("click", () => showTestimonial(1));
-
-dots.addEventListener("click", (event) => {
-  const dot = event.target.closest("[data-dot]");
-  if (!dot) return;
-  activeTestimonial = Number(dot.dataset.dot);
-  renderTestimonial();
-});
-
-emailjs.init({
-    publicKey: "xZ77FASx4p7NnVQLo",
-});
+function updateNav(){
+  const active=[...document.querySelectorAll("main section[id]")].filter(s=>s.getBoundingClientRect().top<145).at(-1);
+  document.querySelectorAll(".desktop-nav a:not(.btn)").forEach(a=>a.classList.toggle("active",a.hash==="#"+active?.id));
+}
+window.addEventListener("hashchange",syncProject);
+window.addEventListener("popstate",syncProject);
+window.addEventListener("scroll",updateNav,{passive:true});
+renderSkills();
+renderFilters();
+renderProjects();
+selectSlide(0);
+syncProject();
+updateNav();
 
 contactForm.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -463,6 +308,8 @@ contactForm.addEventListener("submit", async (event) => {
     status.textContent = "Sending...";
 
     try {
+        if(!window.emailjs) throw new Error("Email service unavailable");
+        emailjs.init({publicKey: "xZ77FASx4p7NnVQLo"});
         await emailjs.send(
             "service_7avqs28",
             "template_kk25l6s",
@@ -474,12 +321,12 @@ contactForm.addEventListener("submit", async (event) => {
             }
         );
 
-        status.textContent = "✅ Message sent successfully!";
+        status.textContent = "Message sent. Thank you!";
         contactForm.reset();
 
     } catch (error) {
-        console.error(error);
-        status.textContent = "❌ Failed to send message.";
+        
+        status.textContent = "The form could not send your message. Please use the email link instead.";
     }
 
     submitBtn.disabled = false;
@@ -488,19 +335,3 @@ contactForm.addEventListener("submit", async (event) => {
 backToTop.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
-
-window.addEventListener("scroll", setActiveNavLink, { passive: true });
-
-document.addEventListener("click", (event) => {
-  const placeholderLink = event.target.closest('a[href="#"]');
-  if (placeholderLink) {
-    event.preventDefault();
-  }
-});
-
-renderSkills();
-renderFilters();
-renderProjects();
-installImageFallbacks();
-renderTestimonial();
-setActiveNavLink();
