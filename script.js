@@ -22,14 +22,14 @@ const projects = [
   },
   {
     id:"qaid-al-tahqiq",title:"Qaid Al-Tahqiq",category:"قيد التحقيق · Android game",groups:["Flutter","Games"],
-    tech:["Flutter","Dart","SQLite","JSON","RTL"],
+    tech:["Flutter","Dart","SQLite","JSON","RTL"],live:"/demos/qaid/",
     intro:"An Arabic detective game that runs offline. Players compare witness accounts, inspect evidence and test a theory before making an accusation.",
     task:"A player should be able to close a case file mid-investigation and return to the same clues, even in airplane mode.",
-    build:["Separated case content from Flutter screens. JSON defines clues, puzzle conditions and the sequence that unlocks new evidence.","Saved progress in SQLite and packaged audio, video and documents locally. An Arabic RTL viewer supports replay, seeking and document zoom.","Tested case progression and resets with Flutter and Python. Verified offline play on Android 14, including a restart during an investigation."]
+    build:["Separated case content from Flutter screens. JSON defines clues, puzzle conditions and the sequence that unlocks new evidence.","Saved progress in SQLite and packaged audio, video and documents locally. An Arabic RTL viewer supports replay, seeking and document zoom.","Tested case progression and resets with Flutter and Python. Verified offline play on Android 14, including a restart during an investigation.","The browser edition lets you investigate the first six stations of Last Seen using the original recordings and puzzles. The full case runs in the Android app."]
   },
   {
     id:"swim-academy",title:"Swim Academy Manager",category:"Single-academy app",groups:["Flutter","Web"],
-    tech:["Flutter","Provider","Firebase Auth","Firestore"],repo:"SwimSaaS",
+    tech:["Flutter","Provider","Firebase Auth","Firestore"],repo:"SwimSaaS",live:"https://swim-38b51.web.app/",
     intro:"A separate app for one academy with more than 50 active swimmers, their parents and coaches.",
     task:"A coach needs to mark attendance quickly after a session. A parent needs the latest evaluation without searching through a group chat.",
     build:["Designed parent and coach views specifically for one academy. Each parent sees records linked to their swimmers.","Used Provider with Flutter and Firestore to keep attendance, evaluation history and subscription details up to date.","Added a coach approval step and directed each account to the appropriate dashboard after sign-in."]
@@ -57,10 +57,10 @@ const projects = [
   },
   {
     id:"barber",title:"Barber Management",category:"Offline business app",groups:["Flutter"],
-    tech:["Flutter","SQLite","Provider"],repo:"Barber",
-    intro:"An offline appointment book that keeps client details and service records on the shop’s device.",
-    task:"A booking should remain accessible even if the shop loses its internet connection.",
-    build:["Used SQLite to store appointments, customers and service records locally.","Separated Flutter screens from local data access and used Provider to refresh views as records change."]
+    tech:["Flutter","SQLite","Provider"],repo:"Barber",live:"/demos/barber/",
+    intro:"An offline checkout and reporting app for barbershops. Each invoice links a barber to the services sold, discounts and payment method.",
+    task:"At closing time, the owner needs to reconcile receipts with each barber’s sales, advances and deductions, even when the shop is offline.",
+    build:["Stored invoices and staff transactions locally in SQLite. Used Provider to update Flutter views and generated printable PDF receipts.","The browser demo uses sample staff and service prices. Try a sale, print a receipt and compare the sales totals by barber."]
   },
   {
     id:"speed",title:"Human Speed Detection",category:"Computer vision",groups:["Flutter","IoT & Vision"],
