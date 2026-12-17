@@ -89,19 +89,24 @@ let activeSkill = Object.keys(skills)[0];
 let activeFilter = "All";
 
 function setLocked(locked) {
+  document.documentElement.classList.toggle("locked", locked);
   body.classList.toggle("locked", locked);
 }
 
 function openMenu() {
   menu.inert = false;
   menu.classList.add("open");
-  menuClose.focus();
+  menu.scrollTop = 0;
   menu.setAttribute("aria-hidden", "false");
   menuToggle.setAttribute("aria-expanded", "true");
+  menuClose.focus({preventScroll:true});
+  appRegions.forEach(el => el.inert = true);
   setLocked(true);
 }
 
 function closeMenu() {
+  if (!menu.classList.contains("open")) return;
+  appRegions.forEach(el => el.inert = false);
   menu.inert = true;
   menu.classList.remove("open");
   menu.setAttribute("aria-hidden", "true");
@@ -211,6 +216,7 @@ function dismiss(){
   previousFocus?.focus({preventScroll:true});
 }
 function syncProject(){
+  closeMenu();
   const p=projects.find(p=>location.hash==="#project-"+p.id);
   if(p)openCaseStudy(p);else dismiss();
 }
@@ -222,6 +228,9 @@ function closeCaseStudy(){
     document.getElementById("projects").scrollIntoView();
   }
 }
+window.matchMedia("(min-width: 980px)").addEventListener("change", e => {
+  if (e.matches) closeMenu();
+});
 menuToggle.addEventListener("click",openMenu);
 menuClose.addEventListener("click",()=>{closeMenu();menuToggle.focus()});
 menu.addEventListener("click",e=>{if(e.target.closest("a"))closeMenu()});

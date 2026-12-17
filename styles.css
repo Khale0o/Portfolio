@@ -52,6 +52,7 @@ body::before {
   z-index: -1;
 }
 
+html.locked,
 body.locked {
   overflow: hidden;
 }
@@ -239,49 +240,53 @@ svg {
   transform: translateY(-2px);
 }
 
+/* A sibling of the blurred header so fixed positioning uses the viewport. */
 .mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  height: 100vh;
+  height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background:
     radial-gradient(circle at 80% 10%, rgba(0, 255, 138, 0.13), transparent 18rem),
-    rgba(25, 25, 31, 0.985);
-  border-left: 1px solid rgba(0, 255, 138, 0.2);
-  box-shadow: var(--shadow-soft);
-  display: flex;
+    var(--bg);
+  padding: 1rem 1.25rem 2rem;
+  padding-top: calc(1rem + env(safe-area-inset-top));
+  padding-bottom: calc(2rem + env(safe-area-inset-bottom));
   flex-direction: column;
   gap: 0.85rem;
-  inset: 0;
-  opacity: 0;
-  padding: 1rem 1.25rem 2rem;
-  pointer-events: none;
-  position: fixed;
-  transform: translateY(-18px);
-  transition: opacity 220ms ease, transform 220ms ease;
-  z-index: 999;
 }
 
 .mobile-menu.open {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translateY(0);
+  display: flex;
+}
+
+.mobile-menu > * {
+  flex-shrink: 0;
 }
 
 .mobile-menu-head {
   align-items: center;
   display: flex;
   justify-content: space-between;
-  margin-bottom: 2rem;
+  margin-bottom: clamp(0.25rem, 3vh, 2rem);
 }
 
-.mobile-menu > a:not(.logo) {
+.mobile-menu > a {
+  align-items: center;
+  display: flex;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 8px;
-  color: var(--text);
   font-family: var(--font-head);
   font-size: 1.2rem;
   min-height: 56px;
-  padding: 0.95rem 1rem;
+  padding: 0.65rem 1rem;
 }
 
-.mobile-menu > a:not(.logo):hover {
+.mobile-menu > a:not(.btn):hover {
   border-color: rgba(0, 255, 138, 0.55);
   color: var(--accent);
 }
@@ -1191,6 +1196,7 @@ h1 span,
 }
 
 @media (min-width: 980px) {
+  .mobile-menu.open,
   .menu-toggle {
     display: none;
   }
