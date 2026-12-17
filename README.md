@@ -4,7 +4,7 @@
 
 I build mobile apps and web dashboards for swimming academies and gyms. My work ranges from recording attendance at the pool to keeping an Arabic detective game playable without an internet connection.
 
-[Portfolio](https://khaledshrief.vercel.app/#projects) · [Flutter CV](https://khaledshrief.vercel.app/cv/Khaled-Shrief-Flutter-Developer.pdf?v=7) · [LinkedIn](https://www.linkedin.com/in/khaled-shrief-61098033a/) · [Email](mailto:Khaled74for@gmail.com)
+[Portfolio](https://khaledshrief.vercel.app/#projects) · [Flutter CV](https://khaledshrief.vercel.app/cv/Khaled-Shrief-Flutter-Developer.pdf?v=8) · [LinkedIn](https://www.linkedin.com/in/khaled-shrief-61098033a/) · [Email](mailto:Khaled74for@gmail.com)
 
 ## Selected work
 
@@ -13,7 +13,7 @@ I build mobile apps and web dashboards for swimming academies and gyms. My work 
 | Easy Swim | A Flutter Web platform for attendance, billing and evaluations across two academies serving 250+ swimmers. | [Website](https://swimsaas-production.web.app/) |
 | Swim Academy Manager | A separate app for one academy with 50+ active swimmers, their parents and coaches. | [Source](https://github.com/Khale0o/SwimSaaS) · [App](https://swim-38b51.web.app/) |
 | Apex Gym | Member check-ins, occupancy and sales tools for three gyms at ApexSolutions EG. | [Prototype](https://github.com/Khale0o/gym) · [Member app](https://apex-gym-system.firebaseapp.com/#/member-app) |
-| قيد التحقيق | An offline Android investigation game with Arabic dialogue, local audio and video, JSON puzzle rules and SQLite progress saves. | [Case study](https://khaledshrief.vercel.app/#project-qaid-al-tahqiq) |
+| قيد التحقيق | An Arabic detective game for Android and the web. Players review recordings and solve puzzles. Progress is saved in SQLite on Android and locally in the browser. | [Play](https://qaid-altahqiq.vercel.app/) · [Case study](https://khaledshrief.vercel.app/#project-qaid-al-tahqiq) |
 | Salon Pro | Barbershop checkout, PDF receipts, staff accounts and local SQLite reporting. | [Source](https://github.com/Khale0o/Barber) · [App](https://salon-pro-khaled.vercel.app/) |
 | Leaf & Loom | Book discovery, session recovery and shopping cart state backed by a REST API. | [Source](https://github.com/Khale0o/BookApp) · [App](https://book-app-three-sable.vercel.app/) |
 | APEX Solutions | The company's Next.js website, including the project carousel and inquiry form. | [Source](https://github.com/Khale0o/apex-solutions-website) · [Website](https://apexsolutionseg.vercel.app/) |

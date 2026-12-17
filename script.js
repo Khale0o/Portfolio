@@ -21,11 +21,11 @@ const projects = [
     build:["Built the member experience and staff dashboard as part of my work at ApexSolutions EG.","Connected check-ins to live occupancy data with Firestore and Riverpod. Staff views cover attendance, member records and point-of-sale activity.","Separated member navigation from staff controls using role-specific routes. The public repository shows the prototype."]
   },
   {
-    id:"qaid-al-tahqiq",title:"Qaid Al-Tahqiq",category:"قيد التحقيق · Android game",groups:["Flutter","Games"],
-    tech:["Flutter","Dart","SQLite","JSON","RTL"],
+    id:"qaid-al-tahqiq",title:"Qaid Al-Tahqiq",category:"قيد التحقيق · Android & Web",groups:["Flutter","Games"],
+    tech:["Flutter","Dart","Riverpod","SQLite","JSON","RTL"],live:"https://qaid-altahqiq.vercel.app/",
     intro:"An Arabic detective game that runs offline. Players compare witness accounts, inspect evidence and test a theory before making an accusation.",
     task:"A player should be able to close a case file mid-investigation and return to the same clues, even in airplane mode.",
-    build:["Separated case content from Flutter screens. JSON defines clues, puzzle conditions and the sequence that unlocks new evidence.","Saved progress in SQLite and packaged audio, video and documents locally. An Arabic RTL viewer supports replay, seeking and document zoom.","Tested case progression and resets with Flutter and Python. Verified offline play on Android 14, including a restart during an investigation."]
+    build:["Separated case content from Flutter screens. JSON defines clues, puzzle conditions and the sequence that unlocks new evidence.","Saved progress in SQLite and packaged audio, video and documents locally. An Arabic RTL viewer supports replay, seeking and document zoom.","Tested case progression and resets with Flutter and Python. Verified offline play on Android 14, including a restart during an investigation.","The web version runs the same Last Seen case. Riverpod switches the save location from SQLite on Android to local browser storage."]
   },
   {
     id:"swim-academy",title:"Swim Academy Manager",category:"Single-academy app",groups:["Flutter","Web"],
