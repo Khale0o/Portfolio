@@ -7,6 +7,13 @@ const skills = {
 const icon = name => `<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
 const projects = [
   {
+    id:"heroes-maker", title:"Heroes Maker Dubai", category:"Website Design & Development", groups:["Web"],
+    tech:[],live:"https://heroesmakerdubai.vercel.app/",
+    intro:"A professional bilingual website developed for a swimming academy in Dubai, designed to showcase swimming programs, attract new customers, and generate inquiries and bookings.",
+    task:"The academy needs a clear way to present its swimming programs to families in Dubai and receive inquiries and booking requests.",
+    build:["Developed a bilingual website for a swimming academy in Dubai, presenting its programs and helping visitors contact the academy about lessons and bookings."]
+  },
+  {
     id:"easy-swim", title:"Easy Swim", category:"Multi-academy SaaS", groups:["Web","Flutter","SaaS"],
     tech:["Flutter Web","Riverpod","Firestore","Firebase Auth"],live:"https://swimsaas-production.web.app/",
     intro:"Two academies use Easy Swim to manage attendance, subscriptions and evaluations for over 250 swimmers.",
@@ -142,10 +149,11 @@ function renderSkills() {
 
 
 let currentSlide = 0;
-const featured = projects.filter(p=>["easy-swim","apex-gym","qaid-al-tahqiq","apex-web"].includes(p.id));
+const featured = projects.filter(p=>["heroes-maker","easy-swim","apex-gym","qaid-al-tahqiq","apex-web"].includes(p.id));
 const appRegions = [...document.querySelectorAll("header,main,footer")];
 const escapeText = value => value.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const art = {
+  "heroes-maker":'<img src="assets/images/heroes-maker-academy.svg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1">',
   "easy-swim":'<div class="lanes"></div><b>Easy<span>Swim</span></b>',
   "apex-gym":'<i class="plate"></i><b>APEX <span>GYM</span></b>',
   "qaid-al-tahqiq":'<i class="case-file"></i><b dir="rtl" lang="ar">قيد التحقيق</b>',
